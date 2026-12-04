@@ -1,6 +1,6 @@
 cask "penknife" do
-  version "1.23"
-  sha256 "8df99545a40aa78dc7782c37e0aadaf4fdd004db13f12b38475e20c462c6a5ff"
+  version "1.24"
+  sha256 "65ae798b13c1f3bcc3744ab8e3c9a03a287e40041bdb60697240b41d2e8ccad2"
 
   url "https://github.com/alexl-l/penknife/releases/download/v#{version}/Penknife-#{version}.zip"
   name "Penknife"
